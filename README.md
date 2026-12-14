@@ -34,7 +34,7 @@ Text instructions -> Motion model -> Doodle renderer -> MP4
 
 Model Evaluation : RL And CVAE
 
-TinyDoodle Evaluation
+## TinyDoodle Evaluation
 ---------------------------
 Original CVAE reward: 0.8184
 RL policy reward:     0.8357
@@ -50,6 +50,21 @@ look_around  | CVAE: 0.6496 | RL: 0.6525
 
 checkpoints/tinydoodle_v02.pt 0.1659 MB
 checkpoints/tinydoodle_rl_v03.pt 0.0144 MB
+
+
+
+## Research Roadmap 
+Version	Research milestone
+V0.1	Synthetic motion dataset ✅
+V0.2	Conditional generative model
+V0.3	Reinforcement learning policy
+V0.4	Independent evaluation and reward improvement
+V0.5	Multi-character motion generation
+V0.6	Natural-language scene understanding
+V0.7	Model quantization and pruning
+V0.8	ONNX CPU inference
+V0.9	Low-memory edge deployment
+V1.0	Prompt-to-doodle video application
 ## Author
 
 Nikesh Adhikari
