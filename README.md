@@ -32,8 +32,24 @@ Text instructions -> Motion model -> Doodle renderer -> MP4
 
 ## Current Status
 
-Phase 1: Project initialization
+Model Evaluation : RL And CVAE
 
+TinyDoodle Evaluation
+---------------------------
+Original CVAE reward: 0.8184
+RL policy reward:     0.8357
+Reward difference:    +0.0173
+
+Per-action rewards:
+stand        | CVAE: 0.9502 | RL: 0.9689
+walk         | CVAE: 0.9459 | RL: 0.9618
+run          | CVAE: 0.8990 | RL: 0.9539
+jump         | CVAE: 0.9476 | RL: 0.9568
+wave         | CVAE: 0.5183 | RL: 0.5206
+look_around  | CVAE: 0.6496 | RL: 0.6525
+
+checkpoints/tinydoodle_v02.pt 0.1659 MB
+checkpoints/tinydoodle_rl_v03.pt 0.0144 MB
 ## Author
 
 Nikesh Adhikari
