@@ -100,6 +100,68 @@ Notes:
 
 Pending benchmark execution.
 
+--------------------------------------------
+## Experimental Results
+
+### Experiment TD-EVAL-001
+
+Models:
+- TinyDoodle V0.2 CVAE
+- TinyDoodle V0.3 CVAE + REINFORCE
+
+Evaluation:
+- Five sampling seeds
+- Six animation actions
+- 3,000 generated sequences per model
+
+### Observed Differences (RL - CVAE)
+
+| Metric | Difference |
+|---|---:|
+| Limb-length variation | -0.000618 |
+| Motion diversity | +0.006245 |
+| Horizontal displacement | +0.001990 |
+| Vertical movement range | +0.000082 |
+| Head movement range | +0.000655 |
+| Hand movement path | -0.000186 |
+
+### Experiment TD-EDGE-001
+
+Hardware:
+AMD Ryzen 5 4500U
+
+Inference:
+CPU
+
+Results:
+- Parameters: 44,820
+- Mean inference latency: 1.462 ms
+- P95 latency: 2.178 ms
+- Process RAM snapshot: 200.43 MB
+
+### Interpretation
+
+The RL-enhanced model showed modest improvements
+in limb-length consistency and aggregate diversity.
+
+The lightweight neural architecture demonstrated
+low-latency CPU motion generation.
+
+These results do not establish perceptual quality,
+statistical significance, or complete video
+generation performance.
+
+### Limitations
+
+1. Synthetic motion dataset
+2. Five evaluation sampling seeds, not independent training runs
+3. No human perceptual evaluation
+4. No independent action recognition benchmark
+5. No end-to-end video rendering benchmark
+6. No measured peak RAM consumption
+7. No mobile-device testing
+8. No comparison against other lightweight models
+
 ## Conclusion
 
 Pending experimental results.
